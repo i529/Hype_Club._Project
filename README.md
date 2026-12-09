@@ -1,6 +1,6 @@
 # HypeClub
 
-HypeClub é uma empresa fictícia, com o intuito de praticar a criação de uma landing page. Em maioria, utilizei Angular como framework e aprendi a modularizar o projeto.
+HypeClub é uma empresa fictícia de design, com o intuito de praticar a criação de uma landing page e angular. Em maioria, utilizei Angular como framework e aprendi a modularizar o projeto.
 
 # Como instalar
 
